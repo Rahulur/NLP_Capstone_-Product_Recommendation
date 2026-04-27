@@ -1,0 +1,14 @@
+nltk
+spacy
+en_core_web_sm
+matplotlib
+seaborn
+numpy
+pandas
+plotly
+textblob
+wordcloud
+imblearn
+scikit-learn
+xgboost
+flask
